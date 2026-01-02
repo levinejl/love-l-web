@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="referrer" content="same-origin">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="keywords" content="金玉良缘-付雪.mp3, 金玉良缘-付雪 在线播放, 金玉良缘-付雪 MP3下载, 金玉良缘-付雪 歌词下载, 免费下载">
+    <meta name="description"
+          content="《金玉良缘-付雪.mp3》免费在线下载与播放，歌曲宝在线音乐搜索，可以在线免费下载全网MP3付费歌曲、流行音乐、经典老歌等。曲库完整，更新迅速，试听流畅，支持高品质|无损音质~">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="音乐MP3免费下载网站">
+    <meta name="application-name" content="音乐MP3免费下载网站">
+    <meta name="format-detection" content="telephone=no">
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon"/>
+
+    <title>金玉良缘-付雪.mp3免费在线下载播放 | 歌曲宝-找歌就用歌曲宝-MP3音乐高品质在线免费下载</title>
+    
+    <link rel="stylesheet" href="//code.bdstatic.com/npm/bootstrap@4.6.1/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="//code.bdstatic.com/npm/font-awesome@4.7.0/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="//code.bdstatic.com/npm/jquery-confirm@3.3.4/dist/jquery-confirm.min.css"/>
+
+    
+    <script src="//code.bdstatic.com/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+
+    
+    <script defer src="//code.bdstatic.com/npm/bootstrap@4.6.1/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="//code.bdstatic.com/npm/jquery-confirm@3.3.4/dist/jquery-confirm.min.js"></script>
+
+        <meta property="og:image" content="http://img2.kuwo.cn/star/albumcover/500/58/34/1888504106.jpg"/>
+    <link href="//code.bdstatic.com/npm/aplayer@1.10.1/dist/APlayer.min.css" rel="stylesheet">
+</head>
+<body>
+
+
+<div class="container" style="max-width: 900px">
+    <nav class="navbar navbar-expand-md navbar-light bg-white px-0 mb-1 font-weight-normal">
+    <a class="navbar-brand font-weight-bolder" style="font-size: 1.5rem;color: #50514F;" href="/">
+        <img src="/static/img/logo.png" width="50" height="50" class="d-inline-block align-middle" alt="logo">
+        歌曲宝
+        <span class="text-muted" style="font-size: smaller">Gequbao.com</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mr-auto">
+            <li class="nav-item">
+                <a class="nav-link" href="/hot-news">资讯</a>
+            </li>
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"
+                   aria-haspopup="true" aria-expanded="false">
+                    排行榜
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdown" style="border-top: 0.15rem solid #1e9fff;">
+                    <a class="dropdown-item" href="/top/week-search"><i class="fa fa-trophy" style="color: #ff6347"></i> 周搜索榜</a>
+                    <a class="dropdown-item" href="/top/week-download"><i class="fa fa-trophy" style="color: #ff6347"></i> 周下载榜</a>
+                </div>
+            </li>
+            <li class="nav-item active">
+                <a class="nav-link reddot" href="/hot-music">推荐</a>
+            </li>
+        </ul>
+
+        <ul class="navbar-nav">
+            <li class="nav-item">
+                <a class="btn btn-outline-dark  btn-sm text-muted" target="_blank" href="/member/history">
+                    我的收藏
+                </a>
+            </li>
+        </ul>
+    </div>
+</nav>        
+    <div class="row mb-2">
+            <div class="col-md-6 mb-1">
+            <div><a href="/product/show?pid=2" title=" 精选3000首无损歌曲U盘68元包邮秒杀中~" target="_blank" class="shine" rel="noopener"><b><i class="fa fa-bullhorn text-red"></i> 精选3000首无损歌曲U盘68元包邮秒杀中~</b></a></div>
+        </div>
+        </div>
+
+    
+    <div id="aplayer">
+        <img src="http://img2.kuwo.cn/star/albumcover/500/58/34/1888504106.jpg" style="width: 90px;height: 90px;" alt="cover">
+    </div>
+    
+    <div class="card shadow-sm mb-3">
+        <div class="card-body py-2">
+            <div id="music-title" class="h5 text-center mb-4 text-truncate">
+                <h1 class="badge badge-light-green" style="max-width: 60%;">金玉良缘-付雪</h1>
+                <button id="music-favorite-btn" class="btn btn-sm rounded-pill border font-weight-bolder"
+                        style="color: #666">
+                </button>
+            </div>
+
+                            <div class="quote-warning mb-2" style="font-size: 0.85rem">
+                    <i class="fa fa-info-circle"></i>
+                    如无法下载或有错误，请刷新重试或点此 <a id="music-feedback-btn" style="text-decoration: underline;"
+                                                           href="javascript:void(0)">反馈</a> 给我们
+                </div>
+            
+            <div class="input-group mb-1 overflow-hidden">
+                <div class="input-group-prepend">
+                    <i class="fa fa-music input-group-text"></i>
+                </div>
+                <span class="form-control bg-light nowrap-hidden">
+                   金玉良缘-付雪.mp3
+                </span>
+                <div class="input-group-append">
+                    <a id="btn-download-mp3" class="btn btn-primary" target="_blank">
+                        <i class="fa fa-download"></i>
+                        下载歌曲</a>
+                </div>
+            </div>
+            <div class="input-group overflow-hidden">
+                <div class="input-group-prepend">
+                    <i class="fa fa-file-text-o input-group-text"></i>
+                </div>
+                <span class="form-control bg-light nowrap-hidden">
+                    [00:00.21]金玉良缘 - 付雪
+[00:00.46]作词：桐华
+[00...
+                </span>
+                <div class="input-group-append">
+                    <a id="btn-download-lrc" class="btn btn-primary"><i class="fa fa-download"></i> 下载歌词</a>
+                </div>
+            </div>
+            <div style="display: block">
+                <div class="content-lrc mt-1" id="content-lrc">[00:00.21]金玉良缘 - 付雪<br />
+[00:00.46]作词：桐华<br />
+[00:00.71]作曲：林海、冯硕<br />
+[00:00.71]原唱：李琦<br />
+[00:00.97]统筹：姜志鹏<br />
+[00:01.21]特别鸣谢：林海音乐<br />
+[00:01.46]发行/出品：重低音X娱咖文化<br />
+[00:01.46]宣传/推广：重低音X谷千文化<br />
+[00:01.71]『酷狗音乐人 • 星曜计划』<br />
+[00:02.21]就算是天定的良缘<br />
+[00:05.43]也会有辛苦<br />
+[00:08.69]对和错<br />
+[00:10.43]都不必太在乎<br />
+[00:14.93]为爱退让并不是输<br />
+[00:20.43]抓紧你的手走过我的朝朝暮暮<br />
+[00:29.18]如果爱是命中注定的相遇<br />
+[00:34.93]为何还会有这么多痛苦<br />
+[00:40.47]是什么遮住了你的双目<br />
+[00:46.47]不再珍惜我的付出<br />
+[00:52.72]如果爱是两心相悦的守护<br />
+[00:58.48]为何还会有这么多痛楚<br />
+[01:04.47]是什么挡住了我的脚步<br />
+[01:10.47]不再心疼你的无助<br />
+[01:19.31]就算是天定的良缘<br />
+[01:22.56]也会有辛苦<br />
+[01:25.56]对和错<br />
+[01:27.57]都不必太在乎<br />
+[01:31.8]为爱退让并不是输<br />
+[01:37.71]抓紧你的手走过<br />
+[01:40.22]我的朝朝暮暮<br />
+[01:56.72]如果爱是命中注定的相遇<br />
+[02:01.71]为何还会有这么多痛苦<br />
+[02:07.47]是什么遮住了你的双目<br />
+[02:13.47]不再珍惜我的付出<br />
+[02:19.72]如果爱是两心相悦的守护<br />
+[02:25.72]为何还会有这么多痛楚<br />
+[02:31.45999]是什么挡住了我的脚步<br />
+[02:37.47]不再心疼你的无助<br />
+[02:46.20999]就算是天定的良缘也会有辛苦<br />
+[02:52.48]对和错都不必太在乎<br />
+[02:58.98]为爱退让并不是输<br />
+[03:04.48]抓紧你的手走过我的朝朝暮暮</div>
+                <div class="expand" data-status="up">展开</div>
+            </div>
+        </div>
+        <div class="card-footer bg-white" id="download-log">
+    <div style="overflow:hidden;height:1rem;line-height: 1rem;">
+        <ul class="list-group">
+                            <li class="text-truncate">
+                    <a href="/music/54201556" title="江湖梦 - 鸾音社" style="font-size: small"
+                       target="_blank">
+                                <span class="text-muted">
+                                    网友刚刚下载了
+                                </span>
+                        江湖梦 - 鸾音社
+                    </a>
+                </li>
+                            <li class="text-truncate">
+                    <a href="/music/30070" title="青丝 - 时光胶囊" style="font-size: small"
+                       target="_blank">
+                                <span class="text-muted">
+                                    网友刚刚下载了
+                                </span>
+                        青丝 - 时光胶囊
+                    </a>
+                </li>
+                            <li class="text-truncate">
+                    <a href="/music/5766" title="不遗憾 - 李荣浩" style="font-size: small"
+                       target="_blank">
+                                <span class="text-muted">
+                                    网友刚刚下载了
+                                </span>
+                        不遗憾 - 李荣浩
+                    </a>
+                </li>
+                            <li class="text-truncate">
+                    <a href="/music/5211193" title="Golden Hour - Kacey Musgraves" style="font-size: small"
+                       target="_blank">
+                                <span class="text-muted">
+                                    网友刚刚下载了
+                                </span>
+                        Golden Hour - Kacey Musgraves
+                    </a>
+                </li>
+                            <li class="text-truncate">
+                    <a href="/music/26062330" title="House Music - 马思唯" style="font-size: small"
+                       target="_blank">
+                                <span class="text-muted">
+                                    网友刚刚下载了
+                                </span>
+                        House Music - 马思唯
+                    </a>
+                </li>
+                            <li class="text-truncate">
+                    <a href="/music/56301" title="波斯猫 - S.H.E" style="font-size: small"
+                       target="_blank">
+                                <span class="text-muted">
+                                    网友刚刚下载了
+                                </span>
+                        波斯猫 - S.H.E
+                    </a>
+                </li>
+                            <li class="text-truncate">
+                    <a href="/music/58139055" title="你怎么说 - 大头针 Official" style="font-size: small"
+                       target="_blank">
+                                <span class="text-muted">
+                                    网友刚刚下载了
+                                </span>
+                        你怎么说 - 大头针 Official
+                    </a>
+                </li>
+                            <li class="text-truncate">
+                    <a href="/music/490158" title="偷心的贼(DJ版) - 何鹏&amp;张启辉" style="font-size: small"
+                       target="_blank">
+                                <span class="text-muted">
+                                    网友刚刚下载了
+                                </span>
+                        偷心的贼(DJ版) - 何鹏&amp;张启辉
+                    </a>
+                </li>
+                            <li class="text-truncate">
+                    <a href="/music/928265" title="我听过你的歌 - 周艳泓&amp;董浩" style="font-size: small"
+                       target="_blank">
+                                <span class="text-muted">
+                                    网友刚刚下载了
+                                </span>
+                        我听过你的歌 - 周艳泓&amp;董浩
+                    </a>
+                </li>
+                            <li class="text-truncate">
+                    <a href="/music/2033" title="Monica - 张国荣" style="font-size: small"
+                       target="_blank">
+                                <span class="text-muted">
+                                    网友刚刚下载了
+                                </span>
+                        Monica - 张国荣
+                    </a>
+                </li>
+                            <li class="text-truncate">
+                    <a href="/music/11992" title="你的万水千山 - 海来阿木" style="font-size: small"
+                       target="_blank">
+                                <span class="text-muted">
+                                    网友刚刚下载了
+                                </span>
+                        你的万水千山 - 海来阿木
+                    </a>
+                </li>
+                            <li class="text-truncate">
+                    <a href="/music/324559" title="活埋 - 李涛" style="font-size: small"
+                       target="_blank">
+                                <span class="text-muted">
+                                    网友刚刚下载了
+                                </span>
+                        活埋 - 李涛
+                    </a>
+                </li>
+                            <li class="text-truncate">
+                    <a href="/music/16759397" title="只做你的新郎(女声版) - 潘华&amp;亮亮" style="font-size: small"
+                       target="_blank">
+                                <span class="text-muted">
+                                    网友刚刚下载了
+                                </span>
+                        只做你的新郎(女声版) - 潘华&amp;亮亮
+                    </a>
+                </li>
+                            <li class="text-truncate">
+                    <a href="/music/94253" title="Nothing In The World - Atomic Kitten" style="font-size: small"
+                       target="_blank">
+                                <span class="text-muted">
+                                    网友刚刚下载了
+                                </span>
+                        Nothing In The World - Atomic Kitten
+                    </a>
+                </li>
+                            <li class="text-truncate">
+                    <a href="/music/99874" title="眉飞色舞(DJ散人版) - DJ散人&amp;郑秀文" style="font-size: small"
+                       target="_blank">
+                                <span class="text-muted">
+                                    网友刚刚下载了
+                                </span>
+                        眉飞色舞(DJ散人版) - DJ散人&amp;郑秀文
+                    </a>
+                </li>
+                            <li class="text-truncate">
+                    <a href="/music/29413799" title="最佳损友 - 陈奕迅" style="font-size: small"
+                       target="_blank">
+                                <span class="text-muted">
+                                    网友刚刚下载了
+                                </span>
+                        最佳损友 - 陈奕迅
+                    </a>
+                </li>
+                            <li class="text-truncate">
+                    <a href="/music/3943003" title="ロマンスを語って (Instrumental) - Berryz工房" style="font-size: small"
+                       target="_blank">
+                                <span class="text-muted">
+                                    网友刚刚下载了
+                                </span>
+                        ロマンスを語って (Instrumental) - Berryz工房
+                    </a>
+                </li>
+                            <li class="text-truncate">
+                    <a href="/music/4198" title="一路向北 - 周杰伦" style="font-size: small"
+                       target="_blank">
+                                <span class="text-muted">
+                                    网友刚刚下载了
+                                </span>
+                        一路向北 - 周杰伦
+                    </a>
+                </li>
+                            <li class="text-truncate">
+                    <a href="/music/153089" title="双截棍 - 周杰伦" style="font-size: small"
+                       target="_blank">
+                                <span class="text-muted">
+                                    网友刚刚下载了
+                                </span>
+                        双截棍 - 周杰伦
+                    </a>
+                </li>
+                    </ul>
+    </div>
+</div>
+<script type="text/javascript">
+    $(document).ready(function () {
+        autoScroll('#download-log');
+    });
+</script>
+    </div>
+
+    
+    <div class="modal fade" id="ad-modal" tabindex="-1" role="dialog" aria-labelledby="ad-modal-title"
+         aria-hidden="true">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="modal-content">
+                <div class="modal-header align-items-center">
+                    <h5 class="modal-title badge bg-success text-white" id="ad-modal-title">
+                        温馨提示
+                    </h5>
+                    <span class="font-weight-bolder text-danger ml-1" id="ad-modal-prompt"></span>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body d-flex justify-content-center" id="ad-modal-prepend">
+
+                </div>
+                <div class="modal-body" id="ad-modal-body">
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    
+    <hr>
+    
+    <div class="card shadow-sm mb-2">
+    <div class="card-body">
+        <h6 class="card-title">
+            <a href="/hot-music/1" style="color:#FF5722;text-shadow: 0 0 1px #ffeb3b;">
+                <img src="/static/img/like.png" alt="hot"> 热门推荐
+            </a>
+            <small>
+                <a class="float-right text-muted" href="/hot-music/1">更多 <i class="fa fa-angle-right"></i></a>
+            </small>
+        </h6>
+        <div class="list-group list-group-flush">
+                            <a href="/music/4189" title="青花瓷-周杰伦"
+                   class="list-group-item list-group-item-action px-0 text-primary text-truncate d-flex justify-content-between align-items-center">
+                <span class="ml-1 text-truncate">
+                   <span style="color: #CC3399" class="font-weight-bolder">青花瓷</span>
+                        -
+                    <small class="text-muted">周杰伦</small>
+                </span>
+                    <i class="fa fa-play-circle" style="font-size: larger"></i>
+                </a>
+                            <a href="/music/35786" title="成都-赵雷"
+                   class="list-group-item list-group-item-action px-0 text-primary text-truncate d-flex justify-content-between align-items-center">
+                <span class="ml-1 text-truncate">
+                   <span style="color: #009999" class="font-weight-bolder">成都</span>
+                        -
+                    <small class="text-muted">赵雷</small>
+                </span>
+                    <i class="fa fa-play-circle" style="font-size: larger"></i>
+                </a>
+                            <a href="/music/18704112" title="搀扶-马健涛"
+                   class="list-group-item list-group-item-action px-0 text-primary text-truncate d-flex justify-content-between align-items-center">
+                <span class="ml-1 text-truncate">
+                   <span style="color: #0099CC" class="font-weight-bolder">搀扶</span>
+                        -
+                    <small class="text-muted">马健涛</small>
+                </span>
+                    <i class="fa fa-play-circle" style="font-size: larger"></i>
+                </a>
+                            <a href="/music/28763" title="特别的人-方大同"
+                   class="list-group-item list-group-item-action px-0 text-primary text-truncate d-flex justify-content-between align-items-center">
+                <span class="ml-1 text-truncate">
+                   <span style="color: #FF6600" class="font-weight-bolder">特别的人</span>
+                        -
+                    <small class="text-muted">方大同</small>
+                </span>
+                    <i class="fa fa-play-circle" style="font-size: larger"></i>
+                </a>
+                            <a href="/music/8821" title="离别开出花-就是南方凯"
+                   class="list-group-item list-group-item-action px-0 text-primary text-truncate d-flex justify-content-between align-items-center">
+                <span class="ml-1 text-truncate">
+                   <span style="color: #336699" class="font-weight-bolder">离别开出花</span>
+                        -
+                    <small class="text-muted">就是南方凯</small>
+                </span>
+                    <i class="fa fa-play-circle" style="font-size: larger"></i>
+                </a>
+                            <a href="/music/229334" title="不值得-梦飞船"
+                   class="list-group-item list-group-item-action px-0 text-primary text-truncate d-flex justify-content-between align-items-center">
+                <span class="ml-1 text-truncate">
+                   <span style="color: #CC0066" class="font-weight-bolder">不值得</span>
+                        -
+                    <small class="text-muted">梦飞船</small>
+                </span>
+                    <i class="fa fa-play-circle" style="font-size: larger"></i>
+                </a>
+                            <a href="/music/4194" title="七里香-周杰伦"
+                   class="list-group-item list-group-item-action px-0 text-primary text-truncate d-flex justify-content-between align-items-center">
+                <span class="ml-1 text-truncate">
+                   <span style="color: #FF33CC" class="font-weight-bolder">七里香</span>
+                        -
+                    <small class="text-muted">周杰伦</small>
+                </span>
+                    <i class="fa fa-play-circle" style="font-size: larger"></i>
+                </a>
+                            <a href="/music/6421" title="十年-陈奕迅"
+                   class="list-group-item list-group-item-action px-0 text-primary text-truncate d-flex justify-content-between align-items-center">
+                <span class="ml-1 text-truncate">
+                   <span style="color: #FF6666" class="font-weight-bolder">十年</span>
+                        -
+                    <small class="text-muted">陈奕迅</small>
+                </span>
+                    <i class="fa fa-play-circle" style="font-size: larger"></i>
+                </a>
+                            <a href="/music/4209" title="简单爱-周杰伦"
+                   class="list-group-item list-group-item-action px-0 text-primary text-truncate d-flex justify-content-between align-items-center">
+                <span class="ml-1 text-truncate">
+                   <span style="color: #339999" class="font-weight-bolder">简单爱</span>
+                        -
+                    <small class="text-muted">周杰伦</small>
+                </span>
+                    <i class="fa fa-play-circle" style="font-size: larger"></i>
+                </a>
+                            <a href="/music/1229" title="别怕我伤心-张信哲"
+                   class="list-group-item list-group-item-action px-0 text-primary text-truncate d-flex justify-content-between align-items-center">
+                <span class="ml-1 text-truncate">
+                   <span style="color: #CCCC00" class="font-weight-bolder">别怕我伤心</span>
+                        -
+                    <small class="text-muted">张信哲</small>
+                </span>
+                    <i class="fa fa-play-circle" style="font-size: larger"></i>
+                </a>
+                    </div>
+    </div>
+</div>
+
+    
+    <div class="row mb-2">
+        </div>
+
+</div>
+
+
+<footer class="bg-dark text-white mt-3 py-2">
+    <div class="text-center">
+                <a href="javascript:void(0)" class="text-white get-setting-btn" rel="nofollow" data-key="swhz_mark"><u>商务合作</u></a>
+                <a href="javascript:void(0)" class="text-white" data-toggle="modal" data-target="#feedbackModal"
+           rel="nofollow"><u>反馈建议</u></a>
+        <a href="javascript:void(0)" class="text-white get-setting-btn" rel="nofollow" data-key="mzsm_mark"><u>免责声明</u></a>
+    </div>
+    <div class="text-center">
+        <a href="/" class="text-white">歌曲宝 - gequbao.com</a> © 2025
+    </div>
+
+    <span style="display: none">
+    
+        <script> var _mtj = _mtj || []; (function () { var mtj = document.createElement("script"); mtj.src = "https://node31.aizhantj.com:21233/tjjs/?k=t8h1bavogbi"; var s = document.getElementsByTagName("script")[0]; s.parentNode.insertBefore(mtj, s); })(); </script>
+    </span>
+</footer>
+
+
+<div class="modal fade" id="feedbackModal" tabindex="-1" role="dialog" aria-labelledby="feedbackModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header" style="border-bottom: none;">
+                <h5 class="modal-title" id="feedbackModalLabel" style="color: #007bff;font-weight: bold;">意见反馈</h5>
+                <button type="button" id="feedbackModalClose" class="close" data-dismiss="modal" aria-label="关闭">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label for="feedbackType">反馈类型</label>
+                    <select class="form-control" id="feedbackType" required>
+                        <option value="" selected disabled>请选择反馈类型</option>
+                        <option value="function">功能建议（网站功能改进建议）</option>
+                        <option value="music">歌曲收录（请提供歌手和歌名）</option>
+                        <option value="other">其他</option>
+                    </select>
+                </div>
+                <div class="form-group" id="link-group" style="display: none">
+                    <label for="feedbackContact">错误链接</label>
+                    <input type="text" class="form-control" placeholder="输入出错的网址链接" id="link" required>
+                </div>
+                <div class="form-group">
+                    <label for="feedbackContent">反馈内容</label>
+                    <textarea class="form-control" id="feedbackContent" rows="3" required
+                              style="resize: none;"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="feedbackContact">联系邮箱</label>
+                    <input type="text" class="form-control" id="feedbackContact" required>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" id="feedbackResetFormBtn" class="btn btn-secondary" style="margin-right: 10px">清空表单
+                </button>
+                <button type="button" id="feedbackSubmitFormBtn" class="btn btn-primary">提交反馈</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+    <script type="text/javascript">
+        window.appData = {"mp3_id":65831,"play_id":"RV5cVHMDVF8CSF4KV3kDUVtWSFleBSRXVQwERl5bVXEaU1tfQlhNVndQUl9QQ1BXVw==","mp3_title":"\u91d1\u7389\u826f\u7f18","mp3_author":"\u4ed8\u96ea","mp3_type":0,"mp3_cover":"http:\/\/img2.kuwo.cn\/star\/albumcover\/500\/58\/34\/1888504106.jpg","mp3_duration":"03:26","mp3_extra_urls":[{"id":1186450,"share_link":"https:\/\/pan.quark.cn\/s\/f4dd87c5a79c","type":"\u5938\u514b","color":"#118AB2","compel_wap":false}],"ap_preload":"metadata","is_robot":false,"extra_url_compel":false,"lrc_is_empty":false,"ad_type":1,"extra_recommend_wap_url":"https:\/\/pan.quark.cn\/s\/f4dd87c5a79c"};
+    </script>
+
+<link rel="preload" as="style" href="https://www.gequbao.com/build/assets/app-BLPigqKs.css" /><link rel="modulepreload" href="https://www.gequbao.com/build/assets/app-BuDA9RlL.js" /><link rel="stylesheet" href="https://www.gequbao.com/build/assets/app-BLPigqKs.css" /><script type="module" src="https://www.gequbao.com/build/assets/app-BuDA9RlL.js"></script>
+    <script defer src="//code.bdstatic.com/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>
+    <script defer src="//cdnjs.cloudflare.com/ajax/libs/layer/3.5.1/layer.min.js"></script>
+            <script defer src="//code.bdstatic.com/npm/jquery.qrcode@1.0.3/jquery.qrcode.min.js"></script>
+        <link rel="modulepreload" href="https://www.gequbao.com/build/assets/music-BfvAhGrO.js" /><link rel="modulepreload" href="https://www.gequbao.com/build/assets/helper-DM6tp4Dt.js" /><script type="module" src="https://www.gequbao.com/build/assets/music-BfvAhGrO.js"></script></body>
+</html>

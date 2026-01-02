@@ -1,0 +1,59 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	// 尽量使用系统字体，移除对 Google Fonts 的强依赖，或者你可以保留 @import
+	font-family: "Poppins", sans-serif;
+	min-height: 100vh;
+	background-color: #dee1e2;
+}
+#app {
+	width: 100vw;
+	height: 100vh;
+	padding: 0;
+	margin: 0;
+	overflow: hidden;
+	// 适配移动端
+	-webkit-overflow-scrolling: touch;
+}
+/** 滚动条样式 */
+::-webkit-scrollbar{ display: none; }
+::-webkit-scrollbar{ width: 4px; background-color: #1c1b1e; }
+::-webkit-scrollbar{ width: 4px; background-color: #f5f5f5; }
+::-webkit-scrollbar{ width: 4px; background-color: #1c1b1e; }
+::-webkit-scrollbar-thumb{ background-color: #434145; }
+::-webkit-scrollbar-thumb{ background-color: #ccc; }
+::-webkit-scrollbar-thumb{ background-color: #434145; }
+
+/* 1. 全局基础指针 */
+html, body { cursor: url('/cursors/normal.ico'), auto; }
+/* 2. 链接、按钮、可点击元素 */
+a, button, [role="button"], .clickable { cursor: url('/cursors/pointer.ico'), pointer; }
+/* 3. 文本输入框 */
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"],
+textarea,
+[contenteditable="true"] {
+	cursor: url('/cursors/text.ico'), text;
+}
+/* 4. 禁用状态 */
+:disabled, .disabled, .is-disabled {
+	cursor: url('/cursors/not-allowed.ico'), not-allowed !important;
+}
+/* 5. 帮助状态 */
+.help, .info-icon { cursor: url('/cursors/help.ico'), help; }
+/* 6. 等待和加载状态 */
+.is-loading { cursor: url('/cursors/busy.gif'), wait; }
+.is-processing { cursor: url('/cursors/progress.gif'), progress; }
+/* 7. 拖拽和移动 */
+.draggable { cursor: url('/cursors/move.gif'), move; }
+/* 8. 精确选择（如绘图区域） */
+.canvas-area { cursor: url('/cursors/crosshair.ico'), crosshair; }
+/* 9. 调整大小 (针对表格或布局调整) */
+.resizer-h { cursor: url('/cursors/col-resize.gif'), col-resize; }
+.resizer-v { cursor: url('/cursors/row-resize.gif'), row-resize; }
